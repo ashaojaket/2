@@ -94,6 +94,9 @@ export function HomePage() {
 
   return (
     <div className="min-h-screen relative overflow-hidden">
+      {/* Debug: Simple background first */}
+      <div className="fixed inset-0 bg-gradient-to-b from-slate-900 via-indigo-900 to-slate-900" style={{ zIndex: 0 }} />
+      
       <WuxiaBackground />
       <ParticleCanvas type="mixed" count={40} />
 
